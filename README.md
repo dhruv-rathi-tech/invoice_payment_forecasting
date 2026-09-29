@@ -108,7 +108,7 @@ The training dashboard generates the following files:
 | encoders.pkl | Label encoders for customer features |
 | feature_columns.pkl | Original feature ordering |
 | selected_features.pkl | Final 15 features selected using RFE |
-0
+
 ---
 
 ## Setup
@@ -116,8 +116,8 @@ The training dashboard generates the following files:
 ### Clone the repository
 
 ```bash
-git clone https://github.com/dhruv-rathi-tech/invoice-payment-forecasting.git
-cd invoice-payment-forecasting
+git clone https://github.com/dhruv-rathi-tech/PayCast.git
+cd PayCast
 ```
 
 ---
